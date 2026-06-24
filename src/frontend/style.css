@@ -1,0 +1,161 @@
+body {
+    margin: 0;
+    background: #eef2f5; /* Light greyish background */
+}
+
+.container {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    color: #1a1a1a;
+    background: #f9fbfd;
+    padding: 30px;
+    border-radius: 16px;
+    max-width: 900px;
+    margin: 40px auto;
+    box-shadow: 0 0 20px rgba(0,0,0,0.05);
+    transition: font-size 0.2s ease;
+}
+h1 {
+    color: #042a70;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.font-control {
+    text-align: center;
+    margin-bottom: 20px;
+}
+select {
+    margin-left: 10px;
+    padding: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+h2 {
+    color: #075099;
+    border-bottom: 2px solid #004d99;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+li {
+    padding: 6px 0;
+    border-bottom: 1px solid #eee;
+}
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+.keyword {
+    font-weight: 600;
+    color: #006e78;
+    cursor: pointer;
+    position: relative;
+    transition: color 0.2s;
+    border-bottom: 1px dashed #006e78; /* Add a subtle underline */
+}
+.keyword:hover {
+    color: #006e78;
+    border-bottom: 1px solid #006e78;
+}
+.tooltip {
+    display: none;
+    position: absolute;
+    top: 22px; /* Adjusted to be slightly below the keyword */
+    left: 0;
+    background: #ffffff;
+    border: 1px solid #d4ddee;
+    border-radius: 8px;
+    padding: 10px; /* Increased padding */
+    z-index: 100;
+    width: 300px; /* Increased width */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1); /* Enhanced shadow */
+    animation: fadeIn 0.2s ease-in-out;
+    line-height: 1.5; /* Improved readability */
+}
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(-8px);} /* Adjusted animation */
+    to {opacity: 1; transform: translateY(0);}
+}
+.tooltip button {
+    background: #e6f0ff;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 10px; /* Increased button padding */
+    margin: 2px;
+    cursor: pointer;
+    font-size: 0.9em; /* Slightly smaller font for buttons */
+    transition: background 0.2s;
+    border: 1px solid #cce0ff; /* Added subtle button border */
+}
+.tooltip button:hover {
+    background: #cce0ff;
+}
+.tooltip p {
+    margin-top: 10px; /* Adjusted margin */
+    font-size: inherit;
+    color: #333;
+}
+input[type="checkbox"] {
+    transform: scale(1.2);
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+/* Form specific styles */
+.upload-section {
+    background: #eaf6ff; /* Lighter background for upload section */
+    border: 1px solid #d0e7ff;
+    padding: 25px;
+    margin-bottom: 30px;
+}
+.upload-section h2 {
+    color: #0056b3;
+    border-bottom-color: #0056b3;
+}
+.form-group {
+    margin-bottom: 15px;
+}
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+.form-group input[type="file"],
+.form-group select {
+    width: calc(100% - 12px); /* Account for padding */
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.upload-section button {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.2s ease;
+}
+.upload-section button:hover {
+    background-color: #0056b3;
+}
+
+/* Loading and error messages */
+#loading {
+    text-align: center;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #007bff;
+}
+#error {
+    text-align: center;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #dc3545;
+}

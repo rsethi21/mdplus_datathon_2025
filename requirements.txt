@@ -1,0 +1,7 @@
+Flask
+transformers
+bert_score
+pandas
+numpy 
+torch
+accelerate
